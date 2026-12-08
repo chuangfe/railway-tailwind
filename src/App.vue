@@ -1,5 +1,7 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import HomePage from './pages/home/index.vue';
+</script>
 
 <template>
-  <h1 class="text-3xl font-bold underline">Hello Tailwind</h1>
+  <HomePage />
 </template>
