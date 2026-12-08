@@ -4,3 +4,9 @@
   --color-oatmeal: #13111c;
   --color-accent: #553f83;
 }
+
+@layer utility {
+  .container {
+    max-width: 1696px;
+  }
+}
