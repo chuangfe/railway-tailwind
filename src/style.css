@@ -1,1 +1,5 @@
 @import "tailwindcss";
+
+@theme {
+  --color-oatmeal: #13111c;
+}
