@@ -6,6 +6,9 @@ import Hero from './components/Hero.vue'
 <template>
   <div class="min-h-screen bg-oatmeal">
     <Header />
-    <Hero />
+
+    <main>
+      <Hero />
+    </main>
   </div>
 </template>
