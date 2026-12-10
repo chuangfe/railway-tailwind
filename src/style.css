@@ -3,6 +3,7 @@
 @theme {
   --color-oatmeal: #13111c;
   --color-accent: #553f83;
+  --color-product-bg: #1b2132;
 }
 
 @layer utility {
