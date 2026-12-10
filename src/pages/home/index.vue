@@ -2,15 +2,21 @@
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 import Product from "./components/Product.vue";
+import Networking from "./components/Networking.vue";
 </script>
 
 <template>
   <div class="min-h-screen bg-oatmeal">
     <Header />
 
-    <main class="flex flex-col gap-4 px-4 pb-4">
-      <Hero />
+    <main class="flex flex-col px-4 pb-100">
+      <div class="pb-4">
+        <Hero />
+      </div>
+
       <Product />
+
+      <Networking />
     </main>
   </div>
 </template>
