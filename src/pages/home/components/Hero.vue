@@ -16,7 +16,7 @@ import corsair from "@/assets/icon-company-corsair-logo-white.svg";
 </script>
 
 <template>
-  <section class="container mx-auto px-4 pb-4">
+  <section class="container">
     <div class="relative">
       <!-- 背景圖 -->
       <img

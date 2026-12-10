@@ -6,8 +6,7 @@
   --color-product-bg: #1b2132;
 }
 
-@layer utility {
-  .container {
-    max-width: 1696px;
-  }
+@utility container {
+  margin-inline: auto;
+  max-width: 1696px;
 }
