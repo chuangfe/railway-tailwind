@@ -95,7 +95,9 @@
         </div>
 
         <!-- svg 動畫站位 -->
-        <div class="col-start-8 col-span-5"></div>
+        <div class="col-start-8 col-span-5 py-32">
+          <div class="h-[508px] bg-gray-800"></div>
+        </div>
       </div>
     </div>
   </section>

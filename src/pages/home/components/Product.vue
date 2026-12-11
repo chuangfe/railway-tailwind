@@ -40,7 +40,7 @@
         </div>
 
         <!-- svg 動畫佔位 -->
-        <div class="h-[825px]"></div>
+        <div class="h-[825px] bg-gray-800"></div>
 
         <div class="grid grid-cols-12 gap-x-4">
           <div class="col-start-1 mx-auto w-[6px] h-full bg-white/10"></div>

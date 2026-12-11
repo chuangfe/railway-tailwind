@@ -62,8 +62,10 @@ import corsair from "@/assets/icon-company-corsair-logo-white.svg";
         </div>
       </div>
 
-      <!-- 動畫容器 -->
-      <div class="relative w-full h-[800px]"></div>
+      <!-- svg 動畫站位 -->
+      <div class="relative w-full h-[800px]">
+        <div class="max-w-[1062px] h-[756px] mx-auto bg-gray-800"></div>
+      </div>
 
       <!-- 相關公司 -->
       <div
