@@ -36,7 +36,7 @@
           <div class="pt-12 flex flex-col gap-6">
             <div class="flex flex-col gap-12">
               <div class="flex flex-row gap-4 items-center">
-                <div class="w-[20px] h-[20px] bg-white shrink-0"></div>
+                <div class="w-[20px] h-[20px] bg-success shrink-0"></div>
 
                 <div class="flex flex-col gap-1">
                   <div class="text-white font-extralight">
@@ -50,7 +50,7 @@
               </div>
 
               <div class="flex flex-row gap-4 items-center">
-                <div class="w-[20px] h-[20px] bg-white shrink-0"></div>
+                <div class="w-[20px] h-[20px] bg-success shrink-0"></div>
 
                 <div class="flex flex-col gap-1">
                   <div class="text-white font-extralight">
@@ -64,7 +64,7 @@
               </div>
 
               <div class="flex flex-row gap-4 items-center">
-                <div class="w-[20px] h-[20px] bg-white shrink-0"></div>
+                <div class="w-[20px] h-[20px] bg-success shrink-0"></div>
 
                 <div class="flex flex-col gap-1">
                   <div class="text-white font-extralight">
@@ -81,7 +81,7 @@
             </div>
 
             <div class="flex flex-row gap-4 items-center">
-              <div class="w-[20px] h-[20px] bg-white"></div>
+              <div class="w-[20px] h-[20px] bg-success"></div>
 
               <div class="text-white">Alternative to</div>
 
