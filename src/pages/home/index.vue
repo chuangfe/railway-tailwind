@@ -3,6 +3,7 @@ import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 import Product from "./components/Product.vue";
 import NetworkAndConnect from "./components/NetworkAndConnect.vue";
+import ScaleAndGrow from './components/ScaleAndGrow.vue';
 </script>
 
 <template>
@@ -17,6 +18,8 @@ import NetworkAndConnect from "./components/NetworkAndConnect.vue";
       <Product />
 
       <NetworkAndConnect />
+
+      <ScaleAndGrow />
     </main>
   </div>
 </template>
