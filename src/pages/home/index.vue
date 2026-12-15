@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
-import Product from "./components/Product.vue";
+import BuildAndDeploy from "./components/BuildAndDeploy.vue";
 import NetworkAndConnect from "./components/NetworkAndConnect.vue";
 import ScaleAndGrow from './components/ScaleAndGrow.vue';
 </script>
@@ -15,7 +15,7 @@ import ScaleAndGrow from './components/ScaleAndGrow.vue';
         <Hero />
       </div>
 
-      <Product />
+      <BuildAndDeploy />
 
       <NetworkAndConnect />
 

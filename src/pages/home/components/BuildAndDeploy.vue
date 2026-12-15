@@ -2,7 +2,7 @@
 
 <template>
   <section class="container">
-    <div class="border border-white/10 rounded-[16px] bg-product-bg">
+    <div class="border border-white/10 rounded-[16px] bg-build-panel-bg">
       <div class="mx-auto max-w-[1160px]">
         <div class="grid grid-cols-12 gap-x-4">
           <div
