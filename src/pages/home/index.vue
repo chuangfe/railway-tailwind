@@ -2,7 +2,7 @@
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 import Product from "./components/Product.vue";
-import Networking from "./components/Networking.vue";
+import NetworkAndConnect from "./components/NetworkAndConnect.vue";
 </script>
 
 <template>
@@ -16,7 +16,7 @@ import Networking from "./components/Networking.vue";
 
       <Product />
 
-      <Networking />
+      <NetworkAndConnect />
     </main>
   </div>
 </template>
