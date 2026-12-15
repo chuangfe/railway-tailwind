@@ -1,5 +1,5 @@
 <script setup lang="ts">
-export type SectionRailThemes = "success";
+export type SectionRailThemes = "success" | "tangerine";
 
 interface Feature {
   title: string;
@@ -46,6 +46,12 @@ const themeClassMap = {
     bg10: "bg-success/10",
     bg: "bg-success",
     text: "text-success",
+  },
+  tangerine: {
+    bg20: "bg-tangerine/20",
+    bg10: "bg-tangerine/10",
+    bg: "bg-tangerine",
+    text: "text-tangerine",
   },
 };
 </script>
