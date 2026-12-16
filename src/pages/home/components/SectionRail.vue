@@ -57,7 +57,7 @@ const themeClassMap = {
 </script>
 
 <template>
-  <section class="border-b border-white/10">
+  <section>
     <div class="container">
       <div class="mx-auto max-w-[1160px] grid grid-cols-12 gap-x-4">
         <!-- 左側的線 -->
