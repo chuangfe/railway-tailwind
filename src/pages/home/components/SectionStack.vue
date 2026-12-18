@@ -90,10 +90,13 @@ const themeClassMap = {
                 class="pt-3 text-[18px] leading-[1.6] font-light tracking-[0.4px] text-white/[0.65]"
               >
                 {{ description }}
+              </p>
+
+              <div>
                 <a :href="learnMoreHref" class="font-light text-white">{{
                   learnMoreText
                 }}</a>
-              </p>
+              </div>
             </div>
           </div>
         </div>
