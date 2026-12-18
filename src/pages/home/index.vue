@@ -5,6 +5,7 @@ import BuildAndDeploy from "./components/BuildAndDeploy.vue";
 import NetworkAndConnect from "./components/NetworkAndConnect.vue";
 import ScaleAndGrow from "./components/ScaleAndGrow.vue";
 import MonitorAndObserve from "./components/MonitorAndObserve.vue";
+import EvolveAndCollaborate from "./components/EvolveAndCollaborate.vue";
 </script>
 
 <template>
@@ -25,6 +26,8 @@ import MonitorAndObserve from "./components/MonitorAndObserve.vue";
       <ScaleAndGrow />
 
       <MonitorAndObserve />
+
+      <EvolveAndCollaborate />
     </main>
   </div>
 </template>
